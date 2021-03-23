@@ -12,6 +12,8 @@
 
 - You then enter in a web browser `127.0.0.1:8080` (you can add the file name after the `:8080` like a normal webserver ex. `127.0.0.1:8080/filename.html`)
 
+- To access phpMyAdmin, enter in the browser `127.0.0.1:8080/phpmyadmin` with the username being `root` and the password being `mustang`.
+
 ## Connecting and editing code using your code editors
 
 I assume most of you use visual studio code, so I will start with that since I use Atom currently.
