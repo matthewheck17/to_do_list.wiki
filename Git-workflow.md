@@ -14,7 +14,7 @@ git add .<br/>
 ^
 This adds all changed files to the staging area
 
-<br/><br/>
+<br/>
 
 git commit -m "description-of-what-was-added"<br/>
 ^
