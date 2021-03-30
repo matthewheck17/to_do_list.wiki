@@ -40,4 +40,4 @@ When you navigate back to your local repo, you will still be on the branch that 
 
 I know this is a bit complex but it will help prevent us from having bad merge conflicts and this is how you will use git in your jobs so its good experience! If you have any questions don't hesitate to reach out. I'm still learning as well but I will help in any way I can!<br/>
 
-Here is a link to a video demonstrating the process: //todo: make video 
+Here is a link to a video demonstrating the process: https://youtu.be/lOF8R0EzYUM
